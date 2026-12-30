@@ -1,0 +1,6 @@
+{
+  "name": "NEONTASK AI",
+  "description": "An AI-powered study platform for organizing subjects, processing study notes and PDFs, learning with a Gemini AI tutor, generating quizzes and flashcards, planning exam prep, and tracking progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
